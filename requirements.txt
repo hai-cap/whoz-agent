@@ -1,0 +1,7 @@
+flask
+gunicorn
+google-cloud-bigquery
+google-cloud-aiplatform
+vertexai
+pandas
+requests

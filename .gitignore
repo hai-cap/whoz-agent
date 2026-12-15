@@ -1,0 +1,9 @@
+client_secret.json
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+token.json
+__pycache__/
+*.pyc
